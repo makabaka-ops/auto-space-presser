@@ -1,0 +1,9 @@
+# 发布包，不入库（体积大且是二进制）
+portable/
+*.zip
+
+# 系统与编辑器杂项
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
